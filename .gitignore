@@ -1,0 +1,38 @@
+# -----------------------------
+# Project-specific ignores
+# -----------------------------
+
+# Dataset (too large for GitHub)
+celeba/
+*.zip
+*.tar.gz
+
+# Virtual environments
+myyproj/
+venv/
+.env/
+
+# Model weights (large, share externally instead)
+models/
+*.pth
+*.pt
+*.ph
+
+# -----------------------------
+# Python-specific ignores
+# -----------------------------
+
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Log files
+*.log
+
+# System files (Mac/Windows)
+.DS_Store
+Thumbs.db

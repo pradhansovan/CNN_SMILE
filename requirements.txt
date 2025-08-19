@@ -1,0 +1,11 @@
+torch
+torchvision
+torchaudio
+matplotlib
+numpy
+jupyter
+ipykernel
+scikit-learn
+pandas
+streamlit
+seaborn
